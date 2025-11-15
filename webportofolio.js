@@ -71,32 +71,6 @@ heroLink.onclick = scrollToHero;
 
 
 
-let studyLink = document.querySelector('.menu ul li a[href="#Study"]');
-let businessLink = document.querySelector('.menu ul li a[href="#Business"]');
-
-
-let studySection = document.getElementById("Study");
-let businessSection = document.getElementById("Business");
-
-function scrollToStudy(event){
-    event.preventDefault();
-   studySection.scrollIntoView({
-        behavior: "smooth"});
-}
-function scrollToBusiness(event){
-    event.preventDefault();
-    businessSection.scrollIntoView({
-        behavior: "smooth"});
-}
-
-
- studyLink.onclick = document.scrollToStudy;
- businessLink.onclick = document.scrollToBusiness;
-
-
-
-
-
  let menuBars = document.getElementById("menu-bars");
  let sidebarResponsive = document.getElementById("sidebar-responsive");
  let closeSidebarButton = document.getElementById("close-sidebar");
